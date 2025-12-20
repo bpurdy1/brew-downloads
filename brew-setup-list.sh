@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+
+# Install Homebrew if not present
+command -v brew >/dev/null 2>&1 || \
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install formulae (explicit installs)
+brew install cmake
+brew install docker
+brew install gh
+brew install git
+brew install go
+brew install make
+brew install neovim
+brew install pyenv
+brew install pyenv-virtualenv
+brew install zsh
+
+# Install casks
+brew install --cask brave-browser
+brew install --cask claude-code
+brew install --cask discord
+brew install --cask firefox
+brew install --cask iterm2
+brew install --cask obsidian
+brew install --cask spotify
+brew install --cask sublime-text
+brew install --cask visual-studio-code
+brew install --cask zed
