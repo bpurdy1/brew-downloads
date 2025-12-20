@@ -5,11 +5,17 @@ command -v brew >/dev/null 2>&1 || \
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # Install formulae (explicit installs)
+brew install awscli
 brew install cmake
+brew install curl
 brew install docker
+brew install fzf
 brew install gh
 brew install git
 brew install go
+brew install jq
+brew install k9s
+brew install kubernetes-cli
 brew install make
 brew install neovim
 brew install pyenv
@@ -20,6 +26,7 @@ brew install zsh
 brew install --cask brave-browser
 brew install --cask claude-code
 brew install --cask discord
+brew install --cask docker-desktop
 brew install --cask firefox
 brew install --cask iterm2
 brew install --cask obsidian
